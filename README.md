@@ -19,7 +19,11 @@ Nhóm đã phân tách báo cáo thành các file chuyên biệt dưới 200 dò
 
 1.  ### 👤 [Báo Cáo Cá Nhân - Vương Nguyệt Bình](ca-nhan-vuong-nguyet-binh.md)
     *   *Nội dung:* Use Case, Quality Question, User Input Grid cá nhân, Prompt yêu cầu AI sinh inputs, và **Scenario Dataset v0 (20 inputs sau lọc)** thuộc quyền sở hữu của Vương Nguyệt Bình (2A202600932).
-2.  ### 👥 [Báo Cáo Nhóm & Scenario Dataset v1](group-merge-v1.md)
+2.  ### 👤 [Báo Cáo Cá Nhân - Hồ Tất Bảo Hoàng](ca-nhan-ho-tat-bao-hoang.md)
+    *   *Nội dung:* Use Case, Quality Question, User Input Grid cá nhân, Prompt yêu cầu AI sinh inputs, và **Scenario Dataset v0 (20 inputs sau lọc)** thuộc quyền sở hữu của Hồ Tất Bảo Hoàng (2A202600699).
+3.  ### 👤 [Báo Cáo Cá Nhân - Nguyễn Xuân Tới](ca-nhan-nguyen-xuan-toi.md)
+    *   *Nội dung:* Use Case, Quality Question, User Input Grid cá nhân, Prompt yêu cầu AI sinh inputs, và **Scenario Dataset v0 (20 inputs sau lọc)** thuộc quyền sở hữu của Nguyễn Xuân Tới (2A202600810).
+4.  ### 👥 [Báo Cáo Nhóm & Scenario Dataset v1](group-merge-v1.md)
     *   *Nội dung:* Bảng chuẩn hóa dimensions của nhóm, ma trận bao phủ (Coverage Matrix), danh sách quyết định merge/deduplicate, **Scenario Dataset v1 cuối cùng (30 rows)**, Group Coverage Review, và Handoff notes chuẩn bị cho quá trình chạy agent & đọc trace.
 
 ---
